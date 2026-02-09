@@ -1,0 +1,20 @@
+{
+  "siteName": "Enjaz General Contracting",
+  "siteNameAr": "إنجاز للمقاولات العامة",
+  "contact": {
+    "phone": "0534714191",
+    "whatsapp": "0534714191",
+    "email": "contact@gcdammam.com",
+    "address": "Dammam, Saudi Arabia",
+    "addressAr": "الدمام، المملكة العربية السعودية"
+  },
+  "features": {
+    "aiAssistant": true,
+    "dynamicPricing": true
+  },
+  "social": {
+    "twitter": "#",
+    "instagram": "#",
+    "linkedin": "#"
+  }
+}
