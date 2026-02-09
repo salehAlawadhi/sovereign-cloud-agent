@@ -4,19 +4,21 @@ import settings from '@/data/settings.json'
 
 export default function Header({ dict, lang }: { dict: any, lang: string }) {
   const isRTL = lang === 'ar'
+  const siteName = settings.siteName as { en: string; ar: string }
 
   return (
     <header className="bg-white shadow-md sticky top-0 z-50">
       <div className="container mx-auto px-4 py-4 flex justify-between items-center">
         {/* Logo */}
         <Link href={`/${lang}`} className="text-2xl font-bold text-blue-900">
-            {isRTL ? settings.siteNameAr : settings.siteName}
+            {lang === 'ar' ? siteName.ar : siteName.en}
         </Link>
 
         {/* Navigation - Desktop */}
         <nav className="hidden md:flex gap-6 items-center font-medium">
           <Link href={`/${lang}`} className="hover:text-blue-600 transition">{dict.nav.home}</Link>
           <Link href={`/${lang}#services`} className="hover:text-blue-600 transition">{dict.nav.services}</Link>
+          <Link href={`/${lang}#gallery`} className="hover:text-blue-600 transition">{dict.nav.projects}</Link>
           <Link href={`/${lang}#contact`} className="hover:text-blue-600 transition">{dict.nav.contact}</Link>
 
           {/* Language Switcher */}

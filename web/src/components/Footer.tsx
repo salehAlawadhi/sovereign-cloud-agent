@@ -3,6 +3,7 @@ import settings from '@/data/settings.json'
 
 export default function Footer({ dict, lang }: { dict: any, lang: string }) {
   const isRTL = lang === 'ar'
+  const location = settings.contact.location as { en: string; ar: string }
 
   return (
     <footer className="bg-gray-900 text-white py-12">
@@ -10,7 +11,7 @@ export default function Footer({ dict, lang }: { dict: any, lang: string }) {
         <div>
           <h3 className="text-xl font-bold mb-4">{dict.contact.title}</h3>
           <p className="mb-2" dir="ltr">{settings.contact.phone}</p>
-          <p className="mb-2">{isRTL ? settings.contact.addressAr : settings.contact.address}</p>
+          <p className="mb-2">{lang === 'ar' ? location.ar : location.en}</p>
         </div>
         <div>
           <h3 className="text-xl font-bold mb-4">{dict.nav.services}</h3>
