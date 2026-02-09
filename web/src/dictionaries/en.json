@@ -1,0 +1,80 @@
+{
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "projects": "Projects",
+    "about": "About Us",
+    "contact": "Contact",
+    "blog": "Blog"
+  },
+  "hero": {
+    "title": "Build Your Dream With Confidence",
+    "subtitle": "Leading General Contracting in Dammam & Eastern Province. From Umbrellas to Full Renovations.",
+    "cta": "Get a Free Quote",
+    "secondaryCta": "Our Services"
+  },
+  "services": {
+    "title": "Our Services",
+    "subtitle": "Comprehensive Construction Solutions",
+    "umbrellas": {
+      "title": "Umbrellas & Shades",
+      "description": "Custom car parking shades, garden umbrellas, and tensile structures."
+    },
+    "screens": {
+      "title": "Screens & Fences",
+      "description": "Privacy screens, metal fences, and security barriers."
+    },
+    "pergolas": {
+      "title": "Pergolas",
+      "description": "Modern wooden and aluminum pergolas for gardens and rooftops."
+    },
+    "hangars": {
+      "title": "Hangars & Warehouses",
+      "description": "Industrial hangars, steel structures, and storage warehouses."
+    },
+    "renovation": {
+      "title": "Restoration & Annexes",
+      "description": "Building restoration, extensions, and majlis construction."
+    },
+    "insulation": {
+      "title": "Insulation",
+      "description": "Roof waterproofing and thermal insulation services."
+    },
+    "paints": {
+      "title": "Paints & Finishes",
+      "description": "High-quality interior and exterior painting and profile finishes."
+    },
+    "pipes": {
+      "title": "Pipe Insulation",
+      "description": "Thermal insulation for water pipes to prevent heat."
+    },
+    "mesh": {
+      "title": "Iron Mesh",
+      "description": "Security mesh for farms, lands, and government projects."
+    }
+  },
+  "testimonials": {
+    "title": "What Our Clients Say",
+    "t1": "Exceptional service! The umbrella installation was quick and professional.",
+    "t2": "Great renovation work on our villa. Highly recommended.",
+    "t3": "Best prices for hangars in Dammam."
+  },
+  "contact": {
+    "title": "Get In Touch",
+    "subtitle": "Ready to start your project? Contact us today.",
+    "nameLabel": "Name",
+    "phoneLabel": "Phone Number",
+    "messageLabel": "Message",
+    "submit": "Send Message",
+    "callUs": "Call Us",
+    "whatsapp": "WhatsApp"
+  },
+  "ai": {
+    "greeting": "Hello! How can I help you with your construction needs today?",
+    "placeholder": "Type your message...",
+    "send": "Send"
+  },
+  "footer": {
+    "rights": "All rights reserved."
+  }
+}

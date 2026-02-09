@@ -1,0 +1,203 @@
+{
+  "siteName": {
+    "en": "Enjaz General Contracting",
+    "ar": "إنجاز للمقاولات العامة"
+  },
+  "contact": {
+    "phone": "0534714191",
+    "whatsapp": "0534714191",
+    "location": {
+      "en": "Dammam, Saudi Arabia",
+      "ar": "الدمام، المملكة العربية السعودية"
+    }
+  },
+  "hero": {
+    "title": {
+      "en": "Build Your Dream With Confidence",
+      "ar": "ابنِ أحلامك بثقة"
+    },
+    "subtitle": {
+      "en": "Leading General Contracting in Dammam & Eastern Province. From Umbrellas to Full Renovations.",
+      "ar": "رائدون في المقاولات العامة بالدمام والمنطقة الشرقية. من المظلات إلى الترميم الشامل."
+    },
+    "cta": {
+      "en": "Get a Free Quote",
+      "ar": "اطلب عرض سعر مجاني"
+    },
+    "backgroundImage": "https://gcdammam.com/wp-content/uploads/2025/07/9-mathlat-1.webp"
+  },
+  "about": {
+    "title": {
+      "en": "About Us",
+      "ar": "من نحن"
+    },
+    "description": {
+      "en": "Welcome to Enjaz General Contracting in Dammam. We are pleased to offer all our services through our website, serving as a link between us and our valued clients. We offer numerous services in metalwork and contracting, including the installation of umbrellas and screens, building hangars and warehouses, restoration and finishing of buildings, and building annexes and majlis in the Eastern Province, Dammam, and Khobar. We also execute roof and pipe insulation works through the best general contractor in Dammam.",
+      "ar": "اهلا وسهلا بكم عملائنا الكرام في مؤسسة مقاولات عامة الدمام حيث يسرنا ان نعرض لكم كافة الخدمات التي نقدمها من خلال موقعنا التي نعتبرة حلقة وصل بيننا , نقدم العديد من الخدمات في مجال الحدادة والمقاولات حيث نقوم بتنفيذ وتركيب المظلات والسواتر وبناء الهناجر والمستودعات , ترميم وتشطيب المباني بناء ملاحق ومجالس في الشرقية الدمام الخبر كما نقوم بتنفيذ اعمال العزل للاسطح والمواسير عبر افضل مقاول عام في الدمام."
+    },
+    "image": "https://gcdammam.com/wp-content/uploads/2025/07/760-1.webp"
+  },
+  "whyChooseUs": {
+    "title": {
+      "en": "Why Choose Us",
+      "ar": "لماذا تختارنا"
+    },
+    "features": [
+      {
+        "title": { "en": "Quality Materials", "ar": "خامات عالية الجودة" },
+        "description": { "en": "We use the best materials that last long.", "ar": "نستخدم أفضل الخامات التي تدوم طويلاً." },
+        "icon": "shield-check"
+      },
+      {
+        "title": { "en": "Expert Team", "ar": "فريق خبير" },
+        "description": { "en": "Skilled professionals for every task.", "ar": "محترفون ذوي خبرة لكل مهمة." },
+        "icon": "users"
+      },
+      {
+        "title": { "en": "Timely Delivery", "ar": "التزام بالمواعيد" },
+        "description": { "en": "We respect your time and project deadlines.", "ar": "نحترم وقتكم ومواعيد المشاريع." },
+        "icon": "clock"
+      },
+      {
+        "title": { "en": "Competitive Pricing", "ar": "أسعار تنافسية" },
+        "description": { "en": "Best services at reasonable prices.", "ar": "أفضل الخدمات بأسعار مناسبة." },
+        "icon": "tag"
+      }
+    ]
+  },
+  "services": [
+    {
+      "id": "umbrellas",
+      "title": { "en": "Umbrellas & Shades", "ar": "مظلات وسواتر" },
+      "description": {
+        "en": "Custom car parking shades, garden umbrellas, and tensile structures.",
+        "ar": "مظلات سيارات مخصصة، مظلات حدائق، وهياكل شد إنشائي."
+      },
+      "icon": "umbrella",
+      "image": "https://gcdammam.com/wp-content/uploads/2025/07/9-mathlat-1.webp"
+    },
+    {
+      "id": "screens",
+      "title": { "en": "Screens & Fences", "ar": "سواتر وحواجز" },
+      "description": {
+        "en": "Privacy screens, metal fences, and security barriers.",
+        "ar": "سواتر خصوصية، أسوار معدنية، وحواجز أمنية."
+      },
+      "icon": "shield",
+      "image": "https://gcdammam.com/wp-content/uploads/2025/07/1-swater-1.webp"
+    },
+    {
+      "id": "pergolas",
+      "title": { "en": "Pergolas", "ar": "برجولات" },
+      "description": {
+        "en": "Modern wooden and aluminum pergolas for gardens and rooftops.",
+        "ar": "برجولات خشبية وألمنيوم حديثة للحدائق والأسطح."
+      },
+      "icon": "home",
+      "image": "https://gcdammam.com/wp-content/uploads/2025/07/2-projolat-1.webp"
+    },
+    {
+      "id": "hangars",
+      "title": { "en": "Hangars & Warehouses", "ar": "هناجر ومستودعات" },
+      "description": {
+        "en": "Industrial hangars, steel structures, and storage warehouses.",
+        "ar": "هناجر صناعية، هياكل فولاذية، ومستودعات تخزين."
+      },
+      "icon": "warehouse",
+      "image": "https://gcdammam.com/wp-content/uploads/2025/07/4-hnager-1.webp"
+    },
+    {
+      "id": "restoration",
+      "title": { "en": "Restoration & Annexes", "ar": "ترميم وملاحق" },
+      "description": {
+        "en": "Building restoration, extensions, and majlis construction.",
+        "ar": "ترميم المباني، التوسعات، وبناء المجالس."
+      },
+      "icon": "hammer",
+      "image": "https://gcdammam.com/wp-content/uploads/2025/07/5-tarmeem-1.webp"
+    },
+    {
+      "id": "insulation",
+      "title": { "en": "Insulation", "ar": "عوازل أسطح" },
+      "description": {
+        "en": "Roof waterproofing and thermal insulation services.",
+        "ar": "خدمات عزل مائي وحراري للأسطح."
+      },
+      "icon": "thermometer",
+      "image": "https://gcdammam.com/wp-content/uploads/2025/07/8-awazeel-1.webp"
+    },
+    {
+      "id": "paints",
+      "title": { "en": "Paints & Finishes", "ar": "دهانات وتشطيبات" },
+      "description": {
+        "en": "High-quality interior and exterior painting and profile finishes.",
+        "ar": "دهانات داخلية وخارجية عالية الجودة وتشطيبات بروفايل."
+      },
+      "icon": "paint-bucket",
+      "image": "https://gcdammam.com/wp-content/uploads/2025/07/7-dhan-1.webp"
+    },
+    {
+      "id": "pipes",
+      "title": { "en": "Pipe Insulation", "ar": "عزل مواسير" },
+      "description": {
+        "en": "Thermal insulation for water pipes to prevent heat.",
+        "ar": "عزل حراري لمواسير المياه لمنع الحرارة."
+      },
+      "icon": "waves",
+      "image": "https://gcdammam.com/wp-content/uploads/2025/07/6-muaseer-1.webp"
+    },
+    {
+      "id": "mesh",
+      "title": { "en": "Iron Mesh", "ar": "شبوك حديد" },
+      "description": {
+        "en": "Security mesh for farms, lands, and government projects.",
+        "ar": "شبوك أمنية للمزارع، الأراضي، والمشاريع الحكومية."
+      },
+      "icon": "grid",
+      "image": "https://gcdammam.com/wp-content/uploads/2025/07/3-shbook-1.webp"
+    }
+  ],
+  "gallery": {
+    "title": { "en": "Our Projects", "ar": "معرض أعمالنا" },
+    "images": [
+      "https://gcdammam.com/wp-content/uploads/2025/07/9-mathlat-2.webp",
+      "https://gcdammam.com/wp-content/uploads/2025/07/1-swater-2.webp",
+      "https://gcdammam.com/wp-content/uploads/2025/07/2-projolat-2.webp",
+      "https://gcdammam.com/wp-content/uploads/2025/07/4-hnager-2.webp",
+      "https://gcdammam.com/wp-content/uploads/2025/07/5-tarmeem-2.webp",
+      "https://gcdammam.com/wp-content/uploads/2025/07/3-shbook-2.webp"
+    ]
+  },
+  "testimonials": {
+    "title": { "en": "Client Testimonials", "ar": "شهادات عملائنا" },
+    "items": [
+      {
+        "name": { "en": "Saleh Al-Omari", "ar": "صالح العمري" },
+        "location": { "en": "Dammam, Al-Shati", "ar": "حي الشاطئ الدمام" },
+        "text": {
+          "en": "Exceptional service, high-quality umbrellas with modern designs, perfect protection for our cars, and fast and professional installation. Very satisfied with the final result.",
+          "ar": "خدمة استثنائية مظلات عالية الجودة بتصاميم عصرية، حماية مثالية لسياراتنا، وتركيب سريع واحترافي. راضون جدا عن النتيجة النهائية."
+        },
+        "image": "https://gcdammam.com/wp-content/uploads/2025/07/person-1-300x300.webp"
+      },
+      {
+        "name": { "en": "Sara Al-Abdullah", "ar": "سارة العبدالله" },
+        "location": { "en": "Al-Faisaliyah", "ar": "حي الفيصلية" },
+        "text": {
+          "en": "A wonderful addition to my garden. The modern pergola with its elegant design and high quality added a touch of luxury and beauty to my favorite outdoor space.",
+          "ar": "اضافة رائعة لحديقتي, البرجولة المودرن بتصميمها الانيق وجودتها العالية، أضفت لمسة من الفخامة والجمال لمكاني الخارجي المفضل."
+        },
+        "image": "https://gcdammam.com/wp-content/uploads/2025/07/person-3-300x300.webp"
+      },
+      {
+        "name": { "en": "Ahmed Al-Ghamdi", "ar": "أحمد الغامدي" },
+        "location": { "en": "Khobar, Al-Olaya", "ar": "حي العليا الخبر" },
+        "text": {
+          "en": "Amazing transformation! Professional building restoration and construction of a luxurious outdoor majlis exceeded all expectations. Attention to detail and quality work worth praise.",
+          "ar": "تحول مذهل ترميم احترافي للمبنى وبناء مجلس خارجي فاخر فاق كل التوقعات. اهتمام بالتفاصيل وجودة عمل تستحق الثناء والتقدير."
+        },
+        "image": "https://gcdammam.com/wp-content/uploads/2025/07/person-2-300x300.webp"
+      }
+    ]
+  }
+}
